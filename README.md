@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** It uses NodeSource's old repo layout, which NodeSource retired, so it can't install current Node.js versions. Use NodeSource's own setup instructions or your distro's packages. Existing Galaxy installs keep working, but there will be no further fixes.
+
 # ansible-nodejs
 
 Ansible role to install NodeJS
